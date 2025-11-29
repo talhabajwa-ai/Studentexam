@@ -1,0 +1,71 @@
+/* Remove default AntD header spacing */
+.ant-layout-header {
+  background: transparent !important;
+  height: auto !important;
+  line-height: normal !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+/* Main Header Container */
+.headerWrapper {
+  background-color: #07108b;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.05);
+  padding: 15px 40px;
+  border-bottom: 1px solid #f0f0f0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+/* Flex container for layout */
+.headerContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* App Title */
+.appTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.appTitle:hover {
+  color: #1890ff;
+}
+
+/* Nav Tags */
+.navTag {
+  font-size: 15px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  user-select: none;
+}
+
+.navTag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logoutTag {
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .appTitle {
+    font-size: 18px;
+  }
+  .navTag {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+}
